@@ -16,10 +16,10 @@
         <a href="#home" class="active">Home</a>
         <a href="#about">About</a>
         <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
         <a href="#skills">Skills</a>
         <a href="#education">Education</a>
         <a href="#contact">Contact</a>
-        <a href ="#experience">Experience</a>
     </nav>
 </header>
 
@@ -28,17 +28,17 @@
         <h1>Hello! My name is <span>Chase Kowalsky</span></h1>
         <h3>I have interests in: <span id="typing-text"></span><span class="cursor">|</span></h3>      
         <p id="welcome-text">
-            Welcome to my page! I am very passionate about video game development, Python, and front-end engineering. 
-            I am currently working as a Teacher's Assistant at Eastern Michigan University to gain more experience 
-            in the field of Computer Science. My goal is to showcase my software production capabilities and my work experience!
+            Welcome to my page! I am a Computer Science student and full-stack software developer passionate about 
+            artificial intelligence, robotics interfaces, and video game development. I currently work as a Software 
+            Engineer Intern at Lacuum and a Teaching Assistant at Eastern Michigan University.
         </p>
         <div class="social-icons">
             <a href="https://www.linkedin.com/in/chasekowalsky/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
             <a href="https://github.com/Lunar8182" target="_blank"><i class="fa-brands fa-github"></i></a>
-            <a href="mailto:chase.kowalsky78@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+            <a href="mailto:ckowals8@emich.edu"><i class="fa-solid fa-envelope"></i></a>
         </div>
         <div class="btn-group">
-            <a href="resume.pdf" class="btn" target="_blank">Download Resume</a>
+            <a href="Chase.Kowalsky.Resume.pdf" class="btn" target="_blank">Download Resume</a>
             <a href="#contact" class="btn btn-secondary">Contact Me</a>
         </div>
     </div>
@@ -57,11 +57,12 @@
         </div>
         <div class="about-text-box">
             <p class="about-text">
-                Hello! I’m Chase, a software developer passionate about building web apps, video games, and learning new technologies. 
-                I enjoy solving complex problems and mastering new programming languages. I currently attend Eastern Michigan University, 
-                pursuing a degree in Computer Science with a minor in Computer Engineering. <br><br>
-                I thrive in team environments and love working on large-scale projects that challenge my skills. 
-                My future plans include earning a Master's Degree in Data Science and collaborating with innovative tech teams.
+                Hello! I’m Chase, a software developer passionate about building full-stack web applications, neural network pipelines, 
+                robotics interfaces, and video games. I enjoy solving complex engineering problems and working across the stack—from 
+                React and TypeScript front-ends to FastAPI, PyTorch, and C# backends. <br><br>
+                I currently attend Eastern Michigan University as a full-ride Eastern-Tuition-Advantage Scholar pursuing a B.S. in 
+                Computer Science. Beyond coding, I serve as a Teaching Assistant and Orientation Group Leader, mentoring students 
+                and collaborating with cross-functional teams to ship impactful software.
             </p>
         </div>
     </div>
@@ -71,56 +72,83 @@
     <h2 class="section-title fade-in">My <span>Projects</span></h2>
     <div class="projects-container">
         <div class="project-card fade-in">
-            <img src="project.png" alt="Portfolio Website">
-            <h3>Portfolio Website</h3>
-            <p>A responsive portfolio site showcasing my projects and skills. Built with HTML, CSS, and modern UI/UX principles.</p>
-            <a href="https://github.com/Lunar8182/portfoliowebsite" class="btn" target="_blank">View Project</a>
+            <img src="overtone.png" alt="Overtone AI Voice Conversion">
+            <h3>Overtone</h3>
+            <p>
+                Adapted an offline RVC neural network into a low-latency, real-time streaming voice inference pipeline using React.js and PyTorch. 
+                Trained custom speaker models on curated audio datasets (9.79 loss with 10 mins of audio) with live hyperparameter tuning.
+            </p>
+            <a href="https://github.com/mtran05/Overtone" class="btn" target="_blank">View on GitHub</a>
         </div>
+
         <div class="project-card fade-in">
-            <img src="project2.png" alt="Weather App">
-            <h3>Weather App</h3>
-            <p>Fetches real-time weather data using APIs and displays dynamic backgrounds based on live weather conditions.</p>
-            <a href="https://github.com/Lunar8182/weatherapp" class="btn" target="_blank">View Project</a>
+            <img src="tetris.png" alt="Tetris Reinforcement Learning Agent">
+            <h3>Tetris Agent</h3>
+            <p>
+                Trained a reinforcement learning agent to play Tetris using Python and PyTorch. Built an after-state environment utilizing 
+                an MLP and Rainbow DQN, boosting performance nearly 600% over baseline to clear 280 lines in a single match.
+            </p>
+            <a href="https://github.com/Lunar8182/461_Tetris" class="btn" target="_blank">View on GitHub</a>
         </div>
+
         <div class="project-card fade-in">
-            <img src="todo.png" alt="Todo App">
-            <h3>Todo-App</h3>
-            <p>A task manager application to help users become more organized. Can be downloaded as a PWA shortcut to your smartphone's homescreen.</p>
-            <a href="https://lunar8182.github.io/todo-list-app-personal-/" class="btn" target="_blank">View Project</a>
+            <img src="emumap.png" alt="EMU Interactive Campus Map">
+            <h3>EMU Interactive Campus Map</h3>
+            <p>
+                Architected a full-stack campus navigation web app using React, Vite, Firebase (Auth, Firestore, SPA Hosting), and ArcGIS. 
+                Refined building search aliases and built automated GitHub Actions CI/CD pipelines for PR previews and production deploys.
+            </p>
+            <a href="https://github.com/Lunar8182/Interactive_Campus_Map" class="btn" target="_blank">View on GitHub</a>
         </div>
+
         <div class="project-card fade-in">
             <img src="Game.png" alt="It Lives In the Woods">
             <h3>It Lives In the Woods</h3>
-            <p>A first person horror puzzle set in a forest, developed with C# and Unity. Can be downloaded from Itch.io or GitHub.</p>
+            <p>
+                Led a 3-person team to build a first-person horror puzzle game in Unity and C#, authoring 1,000+ lines of OOP scripts. 
+                Managed version control with GitHub and Plastic SCM, winning 1st place out of 11 teams for Best Video Game.
+            </p>
             <a href="https://github.com/Lunar8182/It-Lives-in-the-Woods" class="btn" target="_blank">Check It Out on GitHub!</a>
-            <a href="#" class="btn" target="_blank">Check It Out on Itch.io!</a>
+            <a href="https://solarsolaire.itch.io/itlivesinthewoods" class="btn" target="_blank">Check It Out on Itch.io!</a>
         </div>
     </div>
 </section>
+
 <section id="experience" class="experience">
     <h2 class="section-title fade-in">My <span>Experience</span></h2>
 
     <div class="experience-container">
 
         <div class="exp-card fade-in glass">
-            <h3>Teacher's Assistant</h3>
-            <p class="exp-company">Eastern Michigan University</p>
-            <p class="exp-date">2025 - Present</p>
+            <h3>Software Engineer Intern</h3>
+            <p class="exp-company">Lacuum • Ann Arbor, MI</p>
+            <p class="exp-date">June 2026 - Present</p>
             <p class="exp-desc">
-                Assisted students in understanding core computer science concepts including programming, debugging, 
-                and problem-solving. Provided guidance on assignments and collaborated with professors to improve course delivery.
+                Developed a full-stack GUI web application using TypeScript, React, FastAPI, and Python on Linux to enable manual control 
+                over Lacuum's lake-cleaning robot. Connected the interface to the robot's Jetson computer and ROS to stream real-time 
+                video feeds, battery health, and connection diagnostics—increasing operational efficiency by 100%.
+            </p>
+        </div>
+
+        <div class="exp-card fade-in glass">
+            <h3>Teaching Assistant</h3>
+            <p class="exp-company">Eastern Michigan University • Ypsilanti, MI</p>
+            <p class="exp-date">Dec. 2025 - Present</p>
+            <p class="exp-desc">
+                Mentored 30+ undergraduate students in Introduction to Web Programming, providing hands-on debugging and instruction 
+                in JavaScript, HTML, CSS, and PHP. Evaluated and graded Computer Organization exams for 20+ students with targeted, 
+                constructive feedback.
             </p>
         </div>
 
         <div class="exp-card fade-in glass">
             <h3>Software Engineer Intern</h3>
-            <p class="exp-company">RASTA</p>
-            <p class="exp-date">Feb. 2026 - Present</p>
+            <p class="exp-company">Rasta • Ypsilanti, MI</p>
+            <p class="exp-date">Feb. 2026 - May 2026</p>
             <p class="exp-desc">
-                Developed an e-commerce website for a start up company using HTML, CSS, JavaScript, and WordPress. Collaborated with
-                a marketing team for website feedback and design improvements. Gained experience in client communication and project management.
-                Tested RASTA's website across multiple browsers and devices to ensure a seamless user experience. Implemented responsive design techniques to optimize the site for mobile users.
-                Tested RASTA's mobile application on iOS platforms to ensure functionality and user experience. Ensured app was ready and safe to acheive 1 second call time for law enforcement.
+                Developed a responsive and accessible e-commerce platform using HTML, CSS, JavaScript, and WordPress to ensure 
+                cross-browser compatibility and an optimal user experience. Executed comprehensive application testing and performance 
+                optimization, achieving a ~3-second emergency response call time for law enforcement.
             </p>
         </div>
 
@@ -129,36 +157,40 @@
 
 <section id="skills" class="skills">
     <h2 class="section-title fade-in">Technical <span>Skills</span></h2>
-    <p id="skills-text" class="fade-in">I have completed coursework in these technologies and am actively working toward full Python certification.</p>
+    <p id="skills-text" class="fade-in">Core languages, frameworks, and tools I use across full-stack, AI/ML, robotics, and game development.</p>
     
     <div class="skills-container">
         <div class="skill-bar fade-in">
-            <span>HTML & CSS</span>
-            <div class="progress-bar"><div class="progress" data-width="90%"></div></div>
+            <span>Python & PyTorch</span>
+            <div class="progress-bar"><div class="progress" data-width="92%"></div></div>
         </div>
         <div class="skill-bar fade-in">
-            <span>Python</span>
-            <div class="progress-bar"><div class="progress" data-width="90%"></div></div>
+            <span>TypeScript, JavaScript & React.js</span>
+            <div class="progress-bar"><div class="progress" data-width="88%"></div></div>
+        </div>
+        <div class="skill-bar fade-in">
+            <span>HTML & CSS</span>
+            <div class="progress-bar"><div class="progress" data-width="92%"></div></div>
+        </div>
+        <div class="skill-bar fade-in">
+            <span>C# & Unity</span>
+            <div class="progress-bar"><div class="progress" data-width="85%"></div></div>
         </div>
         <div class="skill-bar fade-in">
             <span>Java</span>
             <div class="progress-bar"><div class="progress" data-width="85%"></div></div>
         </div>
         <div class="skill-bar fade-in">
-            <span>JavaScript</span>
-            <div class="progress-bar"><div class="progress" data-width="60%"></div></div>
+            <span>FastAPI, Node.js & ROS</span>
+            <div class="progress-bar"><div class="progress" data-width="80%"></div></div>
         </div>
         <div class="skill-bar fade-in">
-            <span>SQL</span>
-            <div class="progress-bar"><div class="progress" data-width="60%"></div></div>
-        </div>
-        <div class="skill-bar fade-in">
-            <span>Git & GitHub</span>
+            <span>Git, GitHub Actions (CI/CD) & Plastic</span>
             <div class="progress-bar"><div class="progress" data-width="95%"></div></div>
         </div>
         <div class="skill-bar fade-in">
-            <span>AWS</span>
-            <div class="progress-bar"><div class="progress" data-width="40%"></div></div>
+            <span>Firebase, Firestore & SQLite3</span>
+            <div class="progress-bar"><div class="progress" data-width="82%"></div></div>
         </div>
     </div>
 </section>
@@ -168,19 +200,19 @@
     <div class="edu-card fade-in glass">
         <img src="emu.jpg" alt="EMU Logo">
         <h3>Eastern Michigan University</h3>
-        <p class="degree">Bachelor of Science in Computer Science</p>
-        <p class="date">Expected Graduation: April 2027</p>
-        <p class="minor">Minor in Computer Engineering Technology</p>
+        <p class="degree">Bachelor of Science in Computer Science • GPA: 3.66</p>
+        <p class="date">Expected Graduation: May 2027</p>
+        <p class="minor">Honors: Eastern-Tuition-Advantage Scholarship (Full-Ride) • Dean's List</p>
         <div class="courses">
             <strong>Relevant Coursework:</strong> 
-            <span>Data Structures</span> • <span>Algorithms</span> • <span>Web Development</span> • <span>Computer Game Programming</span> • <span>Databases For Engineers</span>
+            <span>Data Structures & Algorithms</span> • <span>Neural Networks</span> • <span>Intro to AI</span> • <span>Game Development</span> • <span>Calculus II</span>
         </div>
     </div>
 </section>
 
 <section id="contact" class="contact">
     <h2 class="section-title fade-in">Contact <span>Me</span></h2>
-    <p class="fade-in" style="text-align: center; color: var(--text-light); margin-bottom: 3rem; font-size: 1.6rem;">Let's connect! Drop me a message below.</p>
+    <p class="fade-in" style="text-align: center; color: var(--text-light); margin-bottom: 3rem; font-size: 1.6rem;">Let's connect! Drop me a message below or reach out at ckowals8@emich.edu.</p>
     
     <form action="https://formspree.io/f/mblpngvq" method="POST" class="contact-form fade-in glass">
         <div class="input-box">
@@ -216,13 +248,12 @@
 
     // Typing Text Effect
     const words = [
-        "Software Engineering",
+        "Full-Stack Engineering",
+        "AI & Machine Learning",
         "Video Game Development",
-        "Front-End Development",
-        "Data Science"
+        "Robotics Software"
     ];
     let i = 0;
-    let timer;
     const typingSpan = document.getElementById("typing-text");
 
     function typeWriter(text, i, cb) {
@@ -276,8 +307,6 @@
 
     // Contact Form Feedback
     document.querySelector('.contact-form').addEventListener('submit', e => {
-        // Formspree handles the submission, we just want to ensure it works smoothly.
-        // Alert can be kept or replaced with a nicer UI notification.
         setTimeout(() => {
             e.target.reset();
         }, 1000);

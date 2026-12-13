@@ -263,7 +263,7 @@ section {
 
 .projects-container {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(2, 1fr);
     gap: 3rem;
 }
 
@@ -275,6 +275,9 @@ section {
     padding: 2.5rem;
     text-align: center;
     transition: 0.4s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 .project-card:hover {
@@ -285,7 +288,7 @@ section {
 
 .project-card img {
     width: 100%;
-    height: 200px;
+    height: 220px;
     object-fit: cover;
     border-radius: 1rem;
     margin-bottom: 2rem;
@@ -297,36 +300,54 @@ section {
 }
 
 .project-card p {
-    font-size: 1.4rem;
+    font-size: 1.5rem;
     color: var(--text-light);
     margin-bottom: 2.5rem;
+    line-height: 1.7;
+}
+
+.project-card .btn {
+    margin-top: auto;
+}
+
+.project-card .btn + .btn {
+    margin-top: 1.2rem;
 }
 
 .experience-container {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(2, 1fr);
     gap: 3rem;
 }
 
 .exp-card {
     padding: 3rem;
     text-align: left;
+    transition: 0.4s ease;
+}
+
+.exp-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--secondary);
+    box-shadow: 0 10px 30px rgba(0, 179, 255, 0.15);
 }
 
 .exp-card h3 {
     font-size: 2.4rem;
-    margin-bottom: 1rem;
+    margin-bottom: 0.8rem;
 }
 
 .exp-company {
     font-size: 1.6rem;
+    font-weight: 600;
     color: var(--secondary);
-    margin-bottom: 0.5rem;
+    margin-bottom: 0.4rem;
 }
 
 .exp-date {
     font-size: 1.4rem;
-    color: var(--text-light);
+    color: var(--primary);
+    font-weight: 500;
     margin-bottom: 1.5rem;
 }
 
@@ -337,7 +358,7 @@ section {
 }
 
 .skills-container {
-    max-width: 800px;
+    max-width: 850px;
     margin: 4rem auto 0;
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -379,7 +400,7 @@ section {
 }
 
 .edu-card {
-    max-width: 700px;
+    max-width: 750px;
     width: 100%;
     padding: 4rem;
     text-align: center;
@@ -400,21 +421,34 @@ section {
 .edu-card .degree {
     font-size: 1.8rem;
     color: var(--secondary);
+    font-weight: 600;
     margin-bottom: 0.5rem;
 }
 
-.edu-card .date, .edu-card .minor {
-    font-size: 1.4rem;
+.edu-card .date {
+    font-size: 1.5rem;
     color: var(--text-light);
-    margin-bottom: 2rem;
+    margin-bottom: 1.2rem;
+}
+
+.edu-card .minor {
+    display: inline-block;
+    font-size: 1.4rem;
+    color: var(--text-main);
+    background: rgba(162, 89, 255, 0.15);
+    border: 1px solid rgba(162, 89, 255, 0.35);
+    padding: 0.6rem 1.6rem;
+    border-radius: 2rem;
+    margin-bottom: 2.2rem;
 }
 
 .courses {
     font-size: 1.4rem;
     color: var(--text-main);
-    background: rgba(0,0,0,0.2);
-    padding: 1.5rem;
+    background: rgba(0, 0, 0, 0.25);
+    padding: 1.8rem;
     border-radius: 1rem;
+    line-height: 1.8;
 }
 
 .courses span {
@@ -438,7 +472,7 @@ section {
 .input-box input, .contact-form textarea {
     width: 100%;
     padding: 1.5rem;
-    background: rgba(0,0,0,0.2);
+    background: rgba(0, 0, 0, 0.2);
     border: 1px solid var(--border-glass);
     border-radius: 1rem;
     color: var(--text-main);
@@ -460,7 +494,11 @@ section {
     .home-content h1 { font-size: 5rem; }
     .btn-group { justify-content: center; }
     .about-content { flex-direction: column; text-align: center; }
-    .skills-container { grid-template-columns: 1fr; }
+    .projects-container,
+    .experience-container,
+    .skills-container { 
+        grid-template-columns: 1fr; 
+    }
 }
 
 @media (max-width: 768px) {
@@ -471,7 +509,7 @@ section {
         width: 100%;
         background: var(--bg-color);
         border-top: 1px solid var(--border-glass);
-        display: none; /* Add JS toggle for mobile menu if desired */
+        display: none; 
     }
     
     .input-box { flex-direction: column; }
